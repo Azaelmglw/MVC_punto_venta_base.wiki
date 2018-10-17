@@ -3,15 +3,25 @@ El presente documento tiene como propósito definir las especificaciones funcion
 
 ### Validación de Clientes.
 * Características.
-Los clientes que ingresan a las sucursales se dividen en dos, -publico en general y cliente preferente-
+*Cada cliente nuevo debe ser registrado con su información personal dentro del sistema explicando los beneficios que una cuenta personal puede proporcionarle a largo plazo con la acumulación de puntos de adquisisciones en dicho establecimiento.
+
+*En dado caso de que el cliente no desee proporcionar sus datos personales para su respectivo registro, será almacenada su <<compra>> en un registro que maneje todos los clientes sin registrar <<público en general>>. 
+
+Los clientes que no cuenten con una cuenta personal no tendrán acceso a los respectivos descuentos que la empresa brinda a sus clientes registrados.
+
 * Descripción.
-En cierto tiempo comprando productos, el publico en general puede convertirse en cliente preferente disfrutando de beneficios que ofrece la empresa, para ello se almacena su información personal (contacto, nombre, dirección, etc...).  
+Se manejarán 3 niveles de descuento a los cuáles puede escalar un cliente registrado dependiendo del total acumulativo de capital que haya proporcionado a la empresa.
+El primer nivel de bono se obtendrá cuando el cliente registrado obtenga un acumulado entre 200 y 500 pesos.
+El segundo nivel seré entra 500 y 3000.
+El tercer nivel se obtendrá cuando el acumulativo del cliente supere los 3000 pesos. 
 
 ### Validación de Usuarios.
 * Características.
- Existen 2 tipos de usuarios para ingresar al sistema, administrador y vendedores. Existen diferentes vendedores por sucursal y un administrador global.
+Existen 2 tipos de usuarios  ingresar al sistema, administrador y vendedores. Existen diferentes vendedores por sucursal y un administrador global.
+Cada una de las sucursales tiene acceso a una cartera de clientes unificada de modo que cada cliente puede obtener sus respectivos beneficios sin importar la sucursal donde realice su compra.
 * Descripción.
-Se puede acceder al sistema solo al personal autorizado y ciertas privilegios menos a los vendedores (Solo pueden acceder a la ventana compras). 
+*Administrador
+*Vendedor
 
 ### Consulta de Información (Productos). 
 * Características.
