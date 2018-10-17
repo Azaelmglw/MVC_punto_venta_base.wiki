@@ -22,9 +22,8 @@ Cada una de las sucursales tiene acceso a una cartera de clientes unificada de m
 * Descripción.
 *Administrador
 *Vendedor
-
-### Consulta de Información (Productos). 
-* Características.
+ 
+### Requerimientos Funcionales:
 El sistema debe permitir la consulta de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
 
 * Productos
@@ -45,24 +44,65 @@ El sistema debe permitir la consulta de los siguientes aspectos de la empresa de
 
 * Empleados
 -> Un código que identifique al empleado unequívocamente.
+
 -> Nombre
+
 -> Apellido Paterno
+
 -> Apellido Materno
+
 -> Tipo de empleado, puede ser Administrador o Vendedor.
+
 -> Teléfono
+
 -> RFC
+
 -> Calle
+
 -> Colonia
+
 -> Número Exterior.
+
 -> Número Interior.
+
 -> Código Postal.
+
 -> Email.
+
 -> Ciudad.
+
 -> Estado.
+
 -> Número de cuenta bancaria.
+
 -> CURP.
 
 *Proveedores
+
+-> Código que identifique al proveedor.
+
+-> Nombre.
+
+-> Apellido Paterno.
+
+-> Apellido Materno.
+
+-> Empresa ala que este pertenece.
+
+-> Calle.
+
+-> Colonia.
+
+-> Código Postal.
+
+-> Email.
+
+-> Teléfono.
+
+-> Ciudad.
+
+-> Estado.
+
 *Ventas
 *Compras
 Muestra información general de los productos.
