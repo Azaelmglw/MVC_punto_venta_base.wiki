@@ -17,7 +17,7 @@ El tercer nivel se obtendrá cuando el acumulativo del cliente supere los 3000 p
 
 ### Validación de Usuarios.
 * Características.
-Existen 2 tipos de usuarios  ingresar al sistema, administrador y vendedores. Existen diferentes vendedores por sucursal y un administrador global.
+Existen 2 tipos de usuarios  que pueden ingresar al sistema, administrador y vendedores. Existen diferentes vendedores por sucursal y un administrador global.
 Cada una de las sucursales tiene acceso a una cartera de clientes unificada de modo que cada cliente puede obtener sus respectivos beneficios sin importar la sucursal donde realice su compra.
 * Descripción.
 * Administrador
