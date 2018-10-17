@@ -25,8 +25,39 @@ Cada una de las sucursales tiene acceso a una cartera de clientes unificada de m
 
 ### Consulta de Información (Productos). 
 * Características.
-El sistema ofrecerá al usuario información general acerca de los productos así como su precio y la existencia, clasificación, descripción, etc.
-* Descripción.
+El sistema debe permitir la consulta de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
+
+*Productos
+-> Un código del producto.
+-> Un nombre que identifique al producto.
+-> Un tipo que permita definir la categoría a la que pertenece ese producto en específico.
+-> El nombre de la marca del producto.
+-> La manera en la que se vende el producto, esto puede ser por pieza, litro, kilo, gramo, etc. Dependiendo del producto.
+-> El precio de el artículo mencionado según sus especificaciones.
+-> La cantidad total y actual de el respectivo producto en almacen.
+
+*Empleados
+-> Un código que identifique al empleado unequívocamente.
+-> Nombre
+-> Apellido Paterno
+-> Apellido Materno
+-> Tipo de empleado, puede ser Administrador o Vendedor.
+-> Teléfono
+-> RFC
+-> Calle
+-> Colonia
+-> Número Exterior.
+-> Número Interior.
+-> Código Postal.
+-> Email.
+-> Ciudad.
+-> Estado.
+-> Número de cuenta bancaria.
+-> CURP.
+
+*Proveedores
+*Ventas
+*Compras
 Muestra información general de los productos.
 
 ### Consulta de Información (Empleados).
