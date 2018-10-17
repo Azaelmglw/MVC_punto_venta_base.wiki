@@ -20,8 +20,8 @@ El tercer nivel se obtendrá cuando el acumulativo del cliente supere los 3000 p
 Existen 2 tipos de usuarios  ingresar al sistema, administrador y vendedores. Existen diferentes vendedores por sucursal y un administrador global.
 Cada una de las sucursales tiene acceso a una cartera de clientes unificada de modo que cada cliente puede obtener sus respectivos beneficios sin importar la sucursal donde realice su compra.
 * Descripción.
-*Administrador
-*Vendedor
+* Administrador
+* Vendedor
  
 ### Requerimientos Funcionales:
 El sistema debe permitir la consulta de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
@@ -43,6 +43,7 @@ El sistema debe permitir la consulta de los siguientes aspectos de la empresa de
 -> La cantidad total y actual de el respectivo producto en almacen.
 
 * Empleados
+
 -> Un código que identifique al empleado unequívocamente.
 
 -> Nombre
@@ -77,7 +78,7 @@ El sistema debe permitir la consulta de los siguientes aspectos de la empresa de
 
 -> CURP.
 
-*Proveedores
+* Proveedores
 
 -> Código que identifique al proveedor.
 
@@ -103,21 +104,10 @@ El sistema debe permitir la consulta de los siguientes aspectos de la empresa de
 
 -> Estado.
 
-*Ventas
-*Compras
+* Ventas
+
+* Compras
 Muestra información general de los productos.
-
-### Consulta de Información (Empleados).
-* Características.
-El sistema ofrecerá al usuario información general acerca de los empleados así como su información personal y de contacto.
-* Descripción.
-Muestra información general de los empleados.
-
-### Consulta de Información (Proveedores).
-* Características.
-El sistema ofrecerá al usuario información general acerca de los proveedores así como su información personal, de contacto y nombre de la empresa a la que pertenecen.
-* Descripción.
-Muestra información general de los proveedores.
 
 ### Consulta de Información (Ventas).
 * Características.
