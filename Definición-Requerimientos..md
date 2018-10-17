@@ -78,6 +78,9 @@ El sistema debe permitir la consulta, administración, registro, modificación y
 
 -> CURP.
 
+-> Contraseña requerida para acceder al sistema y a los privilegios destinados a dicho usario dentro de este.
+
+
 ### Proveedores
 
 -> Código que identifique al proveedor.
@@ -104,7 +107,6 @@ El sistema debe permitir la consulta, administración, registro, modificación y
 
 -> Estado.
 
--> Contraseña requerida para acceder al sistema y a los privilegios destinados a dicho usario dentro de este.
 
 ### Ventas.
 
@@ -140,32 +142,17 @@ En el aspecto de ventas debe existir un detalle en el que sea desplegado la info
 
 -> El total agregando tanto el IVA como el subtotal.
 
-### Consulta de Información (Ventas).
-* Características.
-El sistema permite al vendedor realizar un proceso de ventas hacia sus clientes y estos registros serán almacenados para su corte en determinado tiempo.
-* Descripción.
-El sistema debe almacenar y realizar el proceso de ventas en el cual se registren las características de productos para determinar el Stock de productos —Si se decrementa o cancela la venta—. 
+Al igual que en el manejo de ventas, las compras necesitan un detalle que desplegue la información complementaria y descriptiva de la adquisisción realizada, este detalle mostrará la cantidad de productos y subtotal de cada uno.
 
-### Consulta de Información (Compras).
-* Características.
-El sistema permite al vendedor realizar un proceso de compras hacia sus proveedores y estos registros serán almacenados para elevar el Stock de productos o notificar de posibles insuficiencias de productos.
-* Descripción.
-El sistema debe almacenar y realizar el proceso de compras en el cual se registren las características de productos para determinar el Stock de productos y las fechas en las que son comprados. 
+### Validación
+Cada parámetro de el manejo de información debe ser validado asegurando la coherencia y estructura de los datos.
 
-### Modificaciones de Información.
-* Características.
-El sistema ofrecerá al administrador editar información general acerca de los productos así como su precio y la existencia del mismo, de la misma manera la edición de sus empleados existentes, clientes y proveedores.
-* Descripción.
-El sistema debe almacenar y validar la información que se edita, posterior debe mostrar alertas en casos de eliminar datos o llenados de administrador extraños.
 
-### Procesos Sencillos.
-* Características.
-El sistema ofrecerá al usuario procesos laborales claros
-* Descripción.
-El sistema ofrecerá al usuario la manera de realizar un proceso con interfaces claras y entendibles, así como un rendimiento más eficaz de los procesos.
+El sistema ofrecerá interfaces de usuario que permitan su uso a personal que no necesariamente cuente con conocimientos computacionales. Por lo que debe ser de fácil aprendizaje, manejar lenguaje natural y guiar al usuario mediante íconos identificables fácilmente.
+
 
 ### Finalización.
 * Características.
-El sistema debe garantizar la culminación de procesos.
+El sistema debe comprobar el correcto almacenamiento y transferencia de datos a lo largo de su implementación y su uso en cada aspecto que lo requiera.
 * Descripción.
 El sistema permitirá al administrador dar a conocer cuando un proceso ha finalizado, así como cancelaciones o validaciones de información. 
