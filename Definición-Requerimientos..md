@@ -24,7 +24,7 @@ Cada una de las sucursales tiene acceso a una cartera de clientes unificada de m
 * Vendedor
  
 ### Requerimientos Funcionales:
-El sistema debe permitir la consulta de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
+El sistema debe permitir la consulta, administración, registro, modificación y eliminación de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
 
 * Productos
 
@@ -42,9 +42,9 @@ El sistema debe permitir la consulta de los siguientes aspectos de la empresa de
 
 -> La cantidad total y actual de el respectivo producto en almacen.
 
-* Empleados
+* Usuarios
 
--> Un código que identifique al empleado unequívocamente.
+-> Un código que identifique al usuario unequívocamente.
 
 -> Nombre
 
@@ -104,10 +104,41 @@ El sistema debe permitir la consulta de los siguientes aspectos de la empresa de
 
 -> Estado.
 
-* Ventas
+-> Contraseña requerida para acceder al sistema y a los privilegios destinados a dicho usario dentro de este.
+
+* Ventas.
+
+-> El código de la venta.
+
+-> La fecha en la que se realizó.
+
+-> El Cliente que realizó la compra.
+
+-> El empleado que realizó la venta.
+
+-> Un subtotal que muestre el costo total sin aplicación de IVA.
+
+-> El porcentaje de Impuestos sobre Valor Aplicado.
+
+-> El total agregando tanto el IVA como el subtotal. 
+
+En el aspecto de ventas debe existir un detalle en el que sea desplegado la información complementaria de dicha venta. Esta información manejará los productos que se compraron en dicha venta la cantidad de dichos productos, el precio en el que actualmente se venden y el total acumulado.
 
 * Compras
-Muestra información general de los productos.
+
+-> El código de la compra.
+
+-> La fecha de la compra.
+
+-> El empleado que realizó dicha compra.
+
+-> El proveedor al que se le realizó la compra.
+
+-> Un subtotal que muestre el costo total sin aplicación de IVA.
+
+-> El porcentaje de Impuestos sobre Valor Aplicado.
+
+-> El total agregando tanto el IVA como el subtotal.
 
 ### Consulta de Información (Ventas).
 * Características.
