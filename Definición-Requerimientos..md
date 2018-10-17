@@ -28,13 +28,20 @@ Cada una de las sucursales tiene acceso a una cartera de clientes unificada de m
 El sistema debe permitir la consulta de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
 
 * Productos
-*-> Un código del producto.
-*-> Un nombre que identifique al producto.
-*-> Un tipo que permita definir la categoría a la que pertenece ese producto en específico.
-*-> El nombre de la marca del producto.
-*-> La manera en la que se vende el producto, esto puede ser por pieza, litro, kilo, gramo, etc. Dependiendo del producto.
-*-> El precio de el artículo mencionado según sus especificaciones.
-*-> La cantidad total y actual de el respectivo producto en almacen.
+
+-> Un código del producto.
+
+-> Un nombre que identifique al producto.
+
+-> Un tipo que permita definir la categoría a la que pertenece ese producto en específico.
+
+-> El nombre de la marca del producto.
+
+-> La manera en la que se vende el producto, esto puede ser por pieza, litro, kilo, gramo, etc. Dependiendo del producto.
+
+-> El precio de el artículo mencionado según sus especificaciones.
+
+-> La cantidad total y actual de el respectivo producto en almacen.
 
 * Empleados
 -> Un código que identifique al empleado unequívocamente.
