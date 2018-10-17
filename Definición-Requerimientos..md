@@ -26,7 +26,7 @@ Cada una de las sucursales tiene acceso a una cartera de clientes unificada de m
 ### Requerimientos Funcionales:
 El sistema debe permitir la consulta, administración, registro, modificación y eliminación de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
 
-* Productos
+### Productos
 
 -> Un código del producto.
 
@@ -42,7 +42,7 @@ El sistema debe permitir la consulta, administración, registro, modificación y
 
 -> La cantidad total y actual de el respectivo producto en almacen.
 
-* Usuarios
+### Usuarios
 
 -> Un código que identifique al usuario unequívocamente.
 
@@ -78,7 +78,7 @@ El sistema debe permitir la consulta, administración, registro, modificación y
 
 -> CURP.
 
-* Proveedores
+### Proveedores
 
 -> Código que identifique al proveedor.
 
@@ -106,7 +106,7 @@ El sistema debe permitir la consulta, administración, registro, modificación y
 
 -> Contraseña requerida para acceder al sistema y a los privilegios destinados a dicho usario dentro de este.
 
-* Ventas.
+### Ventas.
 
 -> El código de la venta.
 
@@ -124,7 +124,7 @@ El sistema debe permitir la consulta, administración, registro, modificación y
 
 En el aspecto de ventas debe existir un detalle en el que sea desplegado la información complementaria de dicha venta. Esta información manejará los productos que se compraron en dicha venta la cantidad de dichos productos, el precio en el que actualmente se venden y el total acumulado.
 
-* Compras
+### Compras
 
 -> El código de la compra.
 
