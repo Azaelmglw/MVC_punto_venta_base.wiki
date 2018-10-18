@@ -24,7 +24,32 @@ Cada una de las sucursales tiene acceso a una cartera de clientes unificada de m
 * Vendedor
  
 ### Requerimientos Funcionales:
+La función que debe implementar el sistema como prioridad máxima es la capacidad de conocer las existencias en almacen de cada sucursal activa, por consiguiente, en caso de que un cliente solicitara un producto y no se tuviera en existencia en la sucursal actual, habría la capacidad de obtenerlo mediante un traslado del producto de una sucursal en la que se encuentre disponible dicho producto.
+
 El sistema debe permitir la consulta, administración, registro, modificación y eliminación de los siguientes aspectos de la empresa de manera sencilla y coherente con las siguientes características:
+
+### Sucursales
+Al contar con varias sucursales, se deben registrar de igual manera los datos que identifiquen a éstas, donde cada una contendrá de manera independiente a sus Vendedores, Productos, Usuarios, etc.
+
+-> Código de la Sucursal.
+
+-> Calle.
+
+-> Número.
+
+-> Colonia.
+
+-> Código Postal.
+
+-> Email.
+
+-> Teléfono.
+
+-> Ciudad.
+
+-> Estado.
+
+-> Gerente.
 
 ### Productos
 
